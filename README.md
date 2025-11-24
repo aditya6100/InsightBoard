@@ -13,6 +13,14 @@ A responsive and feature-rich admin dashboard built with React. This project ser
 
 ---
 
+## ℹ️ About InsightBoard
+
+InsightBoard is a modern, responsive admin dashboard template built with React. It provides a comprehensive suite of tools for managing key aspects of your application or business, including real-time analytics, user management, order tracking, and custom reports. Designed for developers, this project emphasizes modularity, reusability, and ease of integration, making it an ideal starting point for your next dashboard-driven application.
+
+---
+
+---
+
 ## ✨ Features
 
 - **Interactive Dashboard**: At-a-glance view of key performance indicators (KPIs).
