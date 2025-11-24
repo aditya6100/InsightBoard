@@ -1,70 +1,183 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# InsightBoard - Admin Dashboard
 
-## Available Scripts
+A responsive and feature-rich admin dashboard built with React. This project serves as a ready-to-use template for building analytics and management panels, providing key metrics, user and order management, and insightful reports.
 
-In the project directory, you can run:
+<br>
 
-### `npm start`
+![Project Status](https://img.shields.io/badge/status-in%20progress-yellow)
+![Tech Stack](https://img.shields.io/badge/tech-React-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+<br>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## ✨ Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Interactive Dashboard**: At-a-glance view of key performance indicators (KPIs).
+- **User Management**: List, search, and view user details.
+- **Order Tracking**: Monitor recent orders and their statuses.
+- **Data Visualization**: Clean and modern charts to represent data.
+- **Responsive Design**: Fully functional on both desktop and mobile devices.
+- **Component-Based Architecture**: Built with reusable and modular React components.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Frontend**: React.js, React Router
+- **Styling**: CSS Modules
+- **Testing**: Jest, React Testing Library
+- **Package Manager**: npm
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 📂 Folder Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Here is the core folder structure of the application:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+/src
+├── components/         # Reusable UI components (Card, Chart, Table, etc.)
+├── data/               # Mock data files (kpis.json, orders.json)
+├── hooks/              # Custom React hooks (e.g., useApi)
+├── pages/              # Main pages/views (Dashboard, Orders, Users)
+├── App.js              # Main application component with routing
+└── index.js            # Entry point of the React application
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📸 Screenshots
 
-## Learn More
+| Dashboard View | Orders Page |
+| :---: | :---: |
+| *`/screenshots/screen1.png`* | *`/screenshots/screen2.png`* |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+*(Note: Add actual screenshots to a `/screenshots` folder in your public directory and update the paths.)*
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🚀 Installation & Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Follow these steps to get the project up and running on your local machine.
 
-### Analyzing the Bundle Size
+**1. Clone the repository:**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+git clone https://github.com/aditya6100/InsightBoard.git
+cd insightboard-admin-dashboard
+```
 
-### Making a Progressive Web App
+**2. Install dependencies:**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+npm install
+```
 
-### Advanced Configuration
+**3. Set up environment variables:**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Create a `.env` file in the root directory and add any environment variables if needed. For this project, no specific variables are required for the default setup.
 
-### Deployment
+```
+# .env (Example)
+REACT_APP_API_URL=http://localhost:5000/api
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 🏃‍♂️ How to Run the Project
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+To run the frontend development server, execute the following command:
+
+```bash
+npm start
+```
+
+The application will be available at `http://localhost:3000`.
+
+---
+
+## 📊 Data Flow
+
+This project currently uses mock JSON data. The data flow is unidirectional, from the data source to the UI components.
+
+```mermaid
+graph TD
+    A[JSON Data Files] -->|Fetch via useApi hook| B(React Pages);
+    B --> C{Dashboard Page};
+    B --> D{Orders Page};
+    B --> E{Users Page};
+
+    C --> F[KPI Cards];
+    C --> G[Main Chart];
+    D --> H[Orders Table];
+    E --> I[Users Table];
+```
+
+---
+
+## 🔗 Demo
+
+- **Live Demo:** [Link to your live demo]
+- **Video Walkthrough:** [Link to your demo video]
+
+---
+
+## 🎯 Use Cases
+
+- **Business Intelligence**: Monitor sales, user activity, and other business metrics.
+- **SaaS Platform**: Manage tenants, subscriptions, and application health.
+- **E-commerce**: Track orders, customers, and inventory from a centralized panel.
+
+---
+
+## 🔮 Future Enhancements
+
+- **Backend Integration**: Connect the dashboard to a real Node.js or Python backend.
+- **Authentication**: Add user login and role-based access control.
+- **More Charts & Filters**: Implement advanced data filtering and more visualization options.
+- **Notifications**: Add a real-time notification system.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! If you have suggestions for improvements, please open an issue or submit a pull request.
+
+1.  **Fork the Project**
+2.  **Create your Feature Branch** (`git checkout -b feature/AmazingFeature`)
+3.  **Commit your Changes** (`git commit -m 'Add some AmazingFeature'`)
+4.  **Push to the Branch** (`git push origin feature/AmazingFeature`)
+5.  **Open a Pull Request**
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+```
+MIT License
+
+Copyright (c) 2025 [Your Name]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

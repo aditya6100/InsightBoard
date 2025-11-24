@@ -1,0 +1,35 @@
+.card {
+  background-color: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  flex: 1;
+  min-width: 200px;
+}
+
+.title {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin: 0 0 10px;
+}
+
+.value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #343a40;
+  margin: 0;
+}
+
+.change {
+  font-size: 0.9rem;
+  margin: 5px 0 0;
+}
+
+.positive {
+  color: #28a745;
+}
+
+.negative {
+  color: #dc3545;
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "orderId": "ORD001",
+    "customer": "John Doe",
+    "date": "2024-07-28T10:30:00Z",
+    "status": "Shipped",
+    "total": 150.75
+  },
+  {
+    "orderId": "ORD002",
+    "customer": "Jane Smith",
+    "date": "2024-07-28T09:45:00Z",
+    "status": "Pending",
+    "total": 230.00
+  },
+  {
+    "orderId": "ORD003",
+    "customer": "Sam Wilson",
+    "date": "2024-07-27T15:20:00Z",
+    "status": "Delivered",
+    "total": 89.99
+  },
+  {
+    "orderId": "ORD004",
+    "customer": "Alice Johnson",
+    "date": "2024-07-28T11:00:00Z",
+    "status": "Shipped",
+    "total": 45.50
+  },
+  {
+    "orderId": "ORD005",
+    "customer": "Bob Brown",
+    "date": "2024-07-26T18:10:00Z",
+    "status": "Cancelled",
+    "total": 199.99
+  },
+  {
+    "orderId": "ORD006",
+    "customer": "Charlie Davis",
+    "date": "2024-07-28T12:00:00Z",
+    "status": "Pending",
+    "total": 310.20
+  },
+  {
+    "orderId": "ORD007",
+    "customer": "Diana Miller",
+    "date": "2024-07-25T14:30:00Z",
+    "status": "Delivered",
+    "total": 75.00
+  },
+  {
+    "orderId": "ORD008",
+    "customer": "Ethan Garcia",
+    "date": "2024-07-28T08:00:00Z",
+    "status": "Shipped",
+    "total": 120.00
+  },
+  {
+    "orderId": "ORD009",
+    "customer": "Fiona White",
+    "date": "2024-07-27T11:45:00Z",
+    "status": "Pending",
+    "total": 500.00
+  },
+  {
+    "orderId": "ORD010",
+    "customer": "George Harris",
+    "date": "2024-07-24T20:00:00Z",
+    "status": "Delivered",
+    "total": 99.99
+  }
+]
